@@ -39,7 +39,7 @@
 |  `care_instructions` | string | not null |
 |  `price` | decimal | not null, scale: 2 |
 |  `markdown` | decimal | scale: 2 |
-|  `search_tags` | array |  | 
+|  `search_tags` | string | not null, array true, default: [] | 
 
 ## `products_items`
 |  column name | data type | details |
