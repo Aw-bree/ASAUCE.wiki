@@ -69,8 +69,8 @@
 ## `filters`
 |  column name | data type | details |
 | --- | --- | --- |
-|  id | integer | not null, primary key |
-|  created_at | date | not null |
-|  updated_at | date | not null |
-|  filter_attribute | string | not null |
-|  filter_option | string | not null |
+|  `id` | integer | not null, primary key |
+|  `created_at` | date | not null |
+|  `updated_at` | date | not null |
+|  `filter_attribute` | string | not null |
+|  `filter_option` | string | not null |
