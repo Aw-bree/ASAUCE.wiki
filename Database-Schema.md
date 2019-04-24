@@ -14,4 +14,63 @@
 | `email lists`     | string    |                           |
 * index on username, unique: true
 * index on session_token, unique: true
-## `users`
+
+## `products`
+|  column name | data type | details |
+| --- | --- | --- |
+|  `id` | integer | not null, primary key |
+|  `created_at` | date | not null |
+|  `updated_at` | date | not null |
+|  `product_code` | integer | not null |
+|  `business` | string | not null |
+|  `range` | string | not null |
+|  `category` | string | not null |
+|  `sub_category` | string | not null |
+|  `brand` | string | not null |
+|  `title` | string | not null |
+|  `color` | string | not null |
+|  `ships_to` | string | not null |
+|  `model_size` | string | not null |
+|  `model_height` | string | not null |
+|  `fabric_stretch` | string | not null |
+|  `fabric_material` | string | not null |
+|  `main_fiber_content` | string | not null |
+|  `care_advice` | string | not null |
+|  `care_instructions` | string | not null |
+|  `price` | float | not null |
+|  `markdown` | float |  |
+|  `search_tags` | string |  | 
+
+## `products_items`
+|  column name | data type | details |
+| --- | --- | --- |
+|  id | integer | not null, primary key |
+|  created_at | date | not null |
+|  updated_at | date | not null |
+|  size | string | not null |
+
+## `orders`
+|  column name | data type | details |
+| --- | --- | --- |
+|  id | integer | not null, primary key |
+|  created_at | date | not null |
+|  updated_at | date | not null |
+|  delivery_type | string | not null |
+|  shipping_state | string | not null |
+
+## `order_items`
+|  column name | data type | details |
+| --- | --- | --- |
+|  id | integer | not null, primary key |
+|  created_at | date | not null |
+|  updated_at | date | not null |
+|  product_item_id | integer | not_null, foreign key |
+
+## `filters`
+|  column name | data type | details |
+| --- | --- | --- |
+|  id | integer | not null, primary key |
+|  created_at | date | not null |
+|  updated_at | date | not null |
+|  filter_attribute | string | not null |
+|  filter_option | string | not null |
