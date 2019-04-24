@@ -44,10 +44,10 @@
 ## `products_items`
 |  column name | data type | details |
 | :--- | :--- | :--- |
-|  id | integer | not null, primary key |
-|  created_at | date | not null |
-|  updated_at | date | not null |
-|  size | string | not null |
+|  `id` | integer | not null, primary key |
+|  `created_at` | date | not null |
+|  `updated_at` | date | not null |
+|  `size` | string | not null |
 
 ## `orders`
 |  column name | data type | details |
