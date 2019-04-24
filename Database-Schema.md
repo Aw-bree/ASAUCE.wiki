@@ -2,8 +2,8 @@
 | column name       | data type | details                  |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `created_at`      | date      | not null                  |
-| `updated_at`      | date      | not null                  |
+| `created_at`      | timestamp | not null                  |
+| `updated_at`      | timestamp | not null                  |
 | `email`           | string    | not null, indexed         |
 | `password_digest` | string    | not null                  |
 | `session token`   | string    | not null, indexed, unique |
@@ -19,8 +19,8 @@
 |  column name | data type | details |
 | --- | --- | --- |
 |  `id` | integer | not null, primary key |
-|  `created_at` | date | not null |
-|  `updated_at` | date | not null |
+|  `created_at` | timestamp | not null |
+|  `updated_at` | timestamp | not null |
 |  `product_code` | integer | not null |
 |  `business` | string | not null |
 |  `range` | string | not null |
@@ -45,16 +45,16 @@
 |  column name | data type | details |
 | :--- | :--- | :--- |
 |  `id` | integer | not null, primary key |
-|  `created_at` | date | not null |
-|  `updated_at` | date | not null |
+|  `created_at` | timestamp | not null |
+|  `updated_at` | timestamp | not null |
 |  `size` | string | not null |
 
 ## `orders`
 |  column name | data type | details |
 | :--- | :--- | :--- |
 |  `id` | integer | not null, primary key |
-|  `created_at` | date | not null |
-|  `updated_at` | date | not null |
+|  `created_at` | timestamp | not null |
+|  `updated_at` | timestamp | not null |
 |  `delivery_type` | string | not null |
 |  `shipping_state` | string | not null |
 
@@ -62,15 +62,15 @@
 |  column name | data type | details |
 | --- | --- | --- |
 |  `id` | integer | not null, primary key |
-|  `created_at` | date | not null |
-|  `updated_at` | date | not null |
+|  `created_at` | timestamp | not null |
+|  `updated_at` | timestamp | not null |
 |  `product_item_id` | integer | not_null, foreign key |
 
 ## `filters`
 |  column name | data type | details |
 | --- | --- | --- |
 |  `id` | integer | not null, primary key |
-|  `created_at` | date | not null |
-|  `updated_at` | date | not null |
+|  `created_at` | timestamp | not null |
+|  `updated_at` | timestamp | not null |
 |  `filter_attribute` | string | not null |
 |  `filter_option` | string | not null |
