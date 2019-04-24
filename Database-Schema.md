@@ -11,7 +11,7 @@
 | `last name`       | string    | not null                  |
 | `date of birth`   | date      | not null                  |
 | `gender`          | string    | not null                  |
-| `email lists`     | string    |                           |
+| `email lists`     | array     |                           |
 * index on username, unique: true
 * index on session_token, unique: true
 
@@ -39,7 +39,7 @@
 |  `care_instructions` | string | not null |
 |  `price` | float | not null |
 |  `markdown` | float |  |
-|  `search_tags` | string |  | 
+|  `search_tags` | array |  | 
 
 ## `products_items`
 |  column name | data type | details |
