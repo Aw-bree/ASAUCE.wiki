@@ -37,8 +37,8 @@
 |  `main_fiber_content` | string | not null |
 |  `care_advice` | string | not null |
 |  `care_instructions` | string | not null |
-|  `price` | float | not null |
-|  `markdown` | float |  |
+|  `price` | decimal | not null, scale: 2 |
+|  `markdown` | decimal | scale: 2 |
 |  `search_tags` | array |  | 
 
 ## `products_items`
