@@ -51,20 +51,20 @@
 
 ## `orders`
 |  column name | data type | details |
-| --- | --- | --- |
-|  id | integer | not null, primary key |
-|  created_at | date | not null |
-|  updated_at | date | not null |
-|  delivery_type | string | not null |
-|  shipping_state | string | not null |
+| :--- | :--- | :--- |
+|  `id` | integer | not null, primary key |
+|  `created_at` | date | not null |
+|  `updated_at` | date | not null |
+|  `delivery_type` | string | not null |
+|  `shipping_state` | string | not null |
 
 ## `order_items`
 |  column name | data type | details |
 | --- | --- | --- |
-|  id | integer | not null, primary key |
-|  created_at | date | not null |
-|  updated_at | date | not null |
-|  product_item_id | integer | not_null, foreign key |
+|  `id` | integer | not null, primary key |
+|  `created_at` | date | not null |
+|  `updated_at` | date | not null |
+|  `product_item_id` | integer | not_null, foreign key |
 
 ## `filters`
 |  column name | data type | details |
