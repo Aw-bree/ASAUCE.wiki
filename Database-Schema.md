@@ -43,7 +43,7 @@
 
 ## `products_items`
 |  column name | data type | details |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 |  id | integer | not null, primary key |
 |  created_at | date | not null |
 |  updated_at | date | not null |
