@@ -1,4 +1,5 @@
-| column name       | data type | details                   |
+## `users`
+| column name       | data type | details                  |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `created_at`      | date      | not null                  |
@@ -11,3 +12,6 @@
 | `date of birth`   | date      | not null                  |
 | `gender`          | string    | not null                  |
 | `email lists`     | string    |                           |
+* index on username, unique: true
+* index on session_token, unique: true
+## `users`
