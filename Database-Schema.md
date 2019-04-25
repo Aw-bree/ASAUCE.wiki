@@ -49,6 +49,7 @@
 |  `updated_at` | timestamp | not null |
 |  `product_id` | integer | not null, foreign key |
 |  `size` | string | not null |
+|  `state` | string | not null |
 
 ## `orders`
 |  column name | data type | details |
