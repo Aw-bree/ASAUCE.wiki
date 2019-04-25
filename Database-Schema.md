@@ -56,6 +56,7 @@
 |  `id` | integer | not null, primary key |
 |  `created_at` | timestamp | not null |
 |  `updated_at` | timestamp | not null |
+|  `user_id` | integer | not null, foreign key |
 |  `delivery_type` | string | not null |
 |  `shipping_state` | string | not null |
 
@@ -65,6 +66,7 @@
 |  `id` | integer | not null, primary key |
 |  `created_at` | timestamp | not null |
 |  `updated_at` | timestamp | not null |
+|  `order_id` | integer | not_null, foreign key |
 |  `product_item_id` | integer | not_null, foreign key |
 
 ## `filters`
