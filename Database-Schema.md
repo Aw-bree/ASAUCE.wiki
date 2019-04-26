@@ -11,6 +11,7 @@
 | `last name`       | string    | not null                  |
 | `date of birth`   | date      | not null                  |
 | `gender`          | string    | not null                  |
+| `country`          | string    | not null                 |
 | `email lists`     | string    | not null, array true, default: []                       |
 * index on username, unique: true
 * index on session_token, unique: true
