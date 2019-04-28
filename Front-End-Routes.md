@@ -8,19 +8,19 @@ Components are organized as follows:
     * Footer
 The following routes, defined in App, will render components between NavBar and Footer.
 
-* /
-  * Splash
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /products
-  * FilterIndex
-  * ProductIndex
-* /products/:productId
-  * ProductComponent
-  * ProductIndex
-  * CartItemForm
-* /cart/
-  * CartItemIndex
-  * CartItemForm
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SignupForm`
+* `/products`
+  * `FilterIndex`
+  * `ProductIndex`
+* `/products/:productId`
+  * `ProductComponent`
+  * `ProductIndex`
+  * `CartItemForm`
+* `/cart/`
+  * `CartItemIndex`
+  * `CartItemForm`
