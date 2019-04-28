@@ -20,7 +20,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/products/:productId`
   * `ProductComponent`
   * `ProductIndex`
-  * `CartItemForm`
+    * `CartItemForm`
 * `/cart/`
   * `CartItemIndex`
   * `CartItemForm`
