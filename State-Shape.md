@@ -63,7 +63,7 @@
       11: {
         id: 11,
         orderId: 10,
-        productItem_Id: 11,
+        productItemId: 11,
       },
       12: {
         id: 12,
@@ -126,6 +126,6 @@
     login: ["Incorrect username/password combination"],
   },
   session: {
-    current_user_id: 2
+    currentUserId: 2
   }
 }
