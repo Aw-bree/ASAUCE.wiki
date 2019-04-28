@@ -5,8 +5,8 @@
       11: {
         id: 11,
         email: "lorem ipsum",
-        first_name: 'lorem',
-        last_name: 'ipsum',
+        firstName: 'lorem',
+        lastName: 'ipsum',
         gender: 'female',
         country: 'US'
       }
@@ -14,36 +14,28 @@
     products: {
       1: {
         id: 1,
-        product_code: 1000,
-        business: "female,"
-        range: 'plus',
-        category: 'top',
-        sub_category: 'tank-top',
-        brand: 'Nike',
-        title: 'lorem ipsum',
-        color: 'black',
-        ships_to: ['US', 'Canada'],
-        model_size: 'XS',
-        model_height: '5 ft',
-        fabric_stretch: 'lorem',
-        fabric_material: 'lorem',
-        main_fiber_content: 'lorem',
-        care_advice: 'lorem',
-        care_instructions: 'lorem ipsum',
+        productCode: 1000,
+        shipsTo: ['US', 'Canada'],
+        modelSize: 'XS',
+        modelHeight: '5 ft',
+        fabricStretch: 'lorem',
+        fabricMaterial: 'lorem',
+        mainFiberContent: 'lorem',
+        careAdvice: 'lorem',
+        careInstructions: 'lorem ipsum',
         price: 78.00,
         markdown: 00.00,
-        search_tags: ['active', 'workout']
       }
     },
     productItems: {
       10: {
-        product_id: 1,
+        productId: 1,
         size: XS,
         state: available
       },
       11: {
         id: 11,
-        product_id: 1,
+        productId: 1,
         size: XS,
         state: available
       },
@@ -58,47 +50,82 @@
       10: {
         id: 10,
         userId: 11,
-        delivery_type: 'ground',
-        shipping_state: 'CA'
+        deliveryType: 'ground',
+        shippingState: 'CA'
       },
     },
     orderItems: {
       10: {
         id: 10,
-        OrderId: 10,
-        ProductItemId: 10,
+        orderId: 10,
+        productItemId: 10,
       },
       11: {
         id: 11,
-        OrderId: 10,
-        ProductItemId: 11,
+        orderId: 10,
+        productItem_Id: 11,
       },
       12: {
         id: 12,
-        OrderId: 10,
-        ProductItemId: 12,
+        orderId: 10,
+        productItemId: 12,
       },
     },
     filters: {
       1: {
         id: 1,
-        filter_attribute: 'top',
-        filter_option: 'crop-top',
+        filterAttribute: 'top',
+        filterOption: 'crop-top',
       },
       2: {
         id: 2,
-        filter_attribute: 'color',
-        filter_option: 'blue',
+        filterAttribute: 'color',
+        filterOption: 'blue',
+      },
+    },
+    productFilters: {
+      10: {
+        id: 10,
+        filterId: 1,
+        productId: 1,
+      },
+      11: {
+        id: 11,
+        filterId: 2,
+        productId: 1,
+      },
+    },
+    tags: {
+      1: {
+        id: 1,
+        tagName: 'Athleisure',
+      },
+      2: {
+        id: 2,
+        tagName: 'Active',
+      },
+    },
+    productTags: {
+      1: {
+        id: 1,
+        tagId: 1,
+        productId: 1,
+      },
+      2: {
+        id: 2,
+        tagId: 2
+        productId: 1,
       },
     },
   },
   ui: {
     loading: true / false
+    filters: [ 1, 2, 3, 4 ]
   },
   errors: {
     login: ["Incorrect username/password combination"],
   },
   session: {
-    currentUserId: 2
+    current_user_id: 2
   }
 }
