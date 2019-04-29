@@ -124,6 +124,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    cartItems: ["Please select a size from the available options"],
   },
   session: {
     currentUserId: 2
