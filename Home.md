@@ -1,7 +1,7 @@
 Welcome to the ASAUCE wiki!
 
 # ASAUCE Design Documents
-ASAUCE Live
+- [[ASAUCE Live | https://asauce.herokuapp.com/#/]]
 
 - [[MVP List | https://github.com/Aw-bree/ASAUCE/wiki/MVP-List]]
 - [[Schema | https://github.com/Aw-bree/ASAUCE/wiki/Schema]]
